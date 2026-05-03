@@ -5,4 +5,7 @@
 "The spice must flow."
 "Fear is the mind-killer."
 this is the quote I forgot
+<<<<<<< HEAD
 
+=======
+>>>>>>> update_dune
